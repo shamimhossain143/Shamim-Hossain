@@ -19,9 +19,9 @@ export const ProfessionalTrainingSection: React.FC<ProfessionalTrainingSectionPr
         
         {/* Section Header */}
         <div className="mb-8 sm:mb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase mb-2 border border-emerald-400/60 bg-emerald-50 text-emerald-800 shadow-xs">
-            <Briefcase className="w-3.5 h-3.5 text-emerald-600" />
-            <span>Professional Growth &amp; Expertise</span>
+          <div className="glass-emerald inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase mb-2">
+            <Briefcase className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-300 relative z-10" />
+            <span className="relative z-10">Professional Growth &amp; Expertise</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-slate-950">
             Professional Training
@@ -37,9 +37,9 @@ export const ProfessionalTrainingSection: React.FC<ProfessionalTrainingSectionPr
           >
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
               <div className="space-y-3">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-emerald-100 border border-emerald-300 text-emerald-800 shadow-xs">
-                  <TrendingUp className="w-3.5 h-3.5 text-emerald-700" />
-                  <span>Professional Training Program</span>
+                <div className="glass-emerald inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-black uppercase tracking-wider">
+                  <TrendingUp className="w-3.5 h-3.5 text-emerald-700 dark:text-emerald-300 relative z-10" />
+                  <span className="relative z-10">Professional Training Program</span>
                 </div>
 
                 <h3 className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-slate-950">
@@ -47,8 +47,8 @@ export const ProfessionalTrainingSection: React.FC<ProfessionalTrainingSectionPr
                 </h3>
 
                 <div className="flex items-center gap-3 flex-wrap">
-                  <span className="px-3.5 py-1 rounded-xl text-sm font-extrabold bg-sky-100 text-sky-800 border border-sky-300 shadow-xs">
-                    {training.program}
+                  <span className="glass-sky px-3.5 py-1 rounded-xl text-sm font-extrabold">
+                    <span className="relative z-10">{training.program}</span>
                   </span>
                   <span className="text-xs sm:text-sm font-bold text-slate-700">
                     Role / Status: <strong className="text-slate-950 font-black">{training.role}</strong>
@@ -65,8 +65,8 @@ export const ProfessionalTrainingSection: React.FC<ProfessionalTrainingSectionPr
                 <span className="text-xs uppercase font-extrabold tracking-wider text-slate-600">
                   Affiliation
                 </span>
-                <span className="px-4 py-2 rounded-xl text-sm font-black bg-gradient-to-r from-sky-600 to-indigo-600 text-white shadow-md">
-                  As-Sunnah SDI Trainee
+                <span className="glass-accent-solid px-4 py-2 rounded-xl text-sm font-black">
+                  <span className="relative z-10">As-Sunnah SDI Trainee</span>
                 </span>
               </div>
             </div>

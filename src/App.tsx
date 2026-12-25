@@ -55,16 +55,21 @@ export default function App() {
         color: isDark ? '#f1f5f9' : '#0f172a'
       }}
     >
-      {/* Background ambient lighting accents */}
+      {/* Background ambient lighting accents for glass refraction */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
         <div
-          className={`absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[400px] rounded-full blur-[140px] transition-opacity duration-500 ${
-            isDark ? 'opacity-20 bg-sky-500' : 'opacity-15 bg-sky-400'
+          className={`absolute -top-40 left-1/2 -translate-x-1/2 w-[820px] h-[420px] rounded-full blur-[140px] transition-opacity duration-500 ${
+            isDark ? 'opacity-25 bg-sky-500' : 'opacity-22 bg-sky-400'
           }`}
         />
         <div
-          className={`absolute top-[40%] -right-40 w-[600px] h-[500px] rounded-full blur-[160px] transition-opacity duration-500 ${
-            isDark ? 'opacity-15 bg-indigo-500' : 'opacity-10 bg-sky-500'
+          className={`absolute top-[36%] -right-40 w-[620px] h-[520px] rounded-full blur-[160px] transition-opacity duration-500 ${
+            isDark ? 'opacity-20 bg-indigo-500' : 'opacity-16 bg-cyan-400'
+          }`}
+        />
+        <div
+          className={`absolute top-[68%] -left-40 w-[560px] h-[460px] rounded-full blur-[150px] transition-opacity duration-500 ${
+            isDark ? 'opacity-15 bg-sky-600' : 'opacity-14 bg-indigo-300'
           }`}
         />
       </div>

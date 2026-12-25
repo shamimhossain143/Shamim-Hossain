@@ -53,8 +53,9 @@ export interface ToolItem {
   category: string;
   description: string;
   level?: string;
-  logoType: 'premiere' | 'aftereffects' | 'capcut' | 'photoshop' | 'illustrator' | 'canva' | 'word' | 'excel' | 'powerpoint' | 'ai-tools';
+  logoType: 'premiere' | 'aftereffects' | 'capcut' | 'photoshop' | 'illustrator' | 'canva' | 'figma' | 'word' | 'excel' | 'powerpoint' | 'ai-tools' | 'chatgpt' | 'gemini' | 'claude' | 'aistudio' | 'elevenlabs' | 'museai';
   color: string;
+  url?: string;
 }
 
 export interface SoftwareCategoryGroup {

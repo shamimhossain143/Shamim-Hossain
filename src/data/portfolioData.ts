@@ -308,6 +308,15 @@ export const SOFTWARE_TOOLS_DATA: SoftwareCategoryGroup[] = [
         color: '#FF9A00'
       },
       {
+        id: 'figma',
+        name: 'Figma',
+        category: 'Graphic Design',
+        description: 'Collaborative UI/UX design, vector editing, wireframing, social graphics & interactive prototyping.',
+        level: 'UI/UX & Editing',
+        logoType: 'figma',
+        color: '#A259FF'
+      },
+      {
         id: 'canva',
         name: 'Canva',
         category: 'Graphic Design',
@@ -356,13 +365,59 @@ export const SOFTWARE_TOOLS_DATA: SoftwareCategoryGroup[] = [
     description: 'Modern generative AI pipelines for prompt-assisted artwork, audio enhancement, and accelerated workflow.',
     tools: [
       {
-        id: 'ai-creative-tools',
-        name: 'AI-powered Creative Tools',
+        id: 'chatgpt',
+        name: 'ChatGPT',
         category: 'AI & Creative Tools',
-        description: 'Generative AI workflows for image upscaling, generative fill, voice synthesis, smart transcripts & prompt-driven ideation.',
-        level: 'Next-Gen Workflow',
-        logoType: 'ai-tools',
-        color: '#8B5CF6'
+        description: 'Scriptwriting, creative brainstorming, content hooks, SEO titles, captions & workflow automation.',
+        level: 'Ideation & Copy',
+        logoType: 'chatgpt',
+        color: '#10A37F'
+      },
+      {
+        id: 'google-gemini',
+        name: 'Google Gemini',
+        category: 'AI & Creative Tools',
+        description: 'Multimodal creative research, visual prompt direction, storyboarding & content planning.',
+        level: 'Multimodal AI',
+        logoType: 'gemini',
+        color: '#4285F4'
+      },
+      {
+        id: 'claude',
+        name: 'Claude',
+        category: 'AI & Creative Tools',
+        description: 'Long-form narrative drafting, script refinement, structured outlines & clear client communication.',
+        level: 'Writing & Strategy',
+        logoType: 'claude',
+        color: '#D97757'
+      },
+      {
+        id: 'google-ai-studio',
+        name: 'Google AI Studio',
+        category: 'AI & Creative Tools',
+        description: 'Rapid AI prototyping, custom prompt workflows, creative web apps & media experimentation.',
+        level: 'AI Prototyping',
+        logoType: 'aistudio',
+        color: '#3B82F6'
+      },
+      {
+        id: 'elevenlabs',
+        name: 'ElevenLabs',
+        category: 'AI & Creative Tools',
+        description: 'Studio-quality AI voiceovers, realistic narration, voice cloning, sound effects & audio dubbing.',
+        level: 'Voice & Audio AI',
+        logoType: 'elevenlabs',
+        color: '#111827'
+      },
+      {
+        id: 'muse-ai',
+        name: 'Muse AI',
+        category: 'AI & Creative Tools',
+        description: 'AI assistant for writing, research, coding, creative ideation & streamlined task workflows.',
+        level: 'AI Agent & Creative',
+        logoType: 'museai',
+        color: '#0064E0',
+        url: 'https://muse.ai/access'
       }
     ]
   }

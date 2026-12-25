@@ -36,16 +36,16 @@ export const GraphicSection: React.FC<GraphicSectionProps> = ({ theme, graphics 
         {/* Section Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 sm:mb-10 gap-4">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase mb-2 border border-sky-400/50 bg-sky-50 text-sky-800 shadow-xs">
-              <ImageIcon className="w-3.5 h-3.5 text-sky-600" />
-              <span>Visual Arts &amp; Key Art</span>
+            <div className="glass-sky inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase mb-2">
+              <ImageIcon className="w-3.5 h-3.5 text-sky-600 dark:text-sky-300 relative z-10" />
+              <span className="relative z-10">Visual Arts &amp; Key Art</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-slate-950">
               Graphic &amp; Poster Designs
             </h2>
           </div>
-          <span className="text-xs font-bold px-3 py-1.5 rounded-full self-start sm:self-auto bg-slate-100 text-slate-700 border border-slate-200">
-            Click image to open high-res lightbox
+          <span className="glass-shape text-xs font-bold px-3.5 py-1.5 rounded-full self-start sm:self-auto">
+            <span className="relative z-10">Click image to open high-res lightbox</span>
           </span>
         </div>
 
@@ -79,8 +79,8 @@ export const GraphicSection: React.FC<GraphicSectionProps> = ({ theme, graphics 
                 </div>
 
                 <div className="absolute top-2.5 left-2.5">
-                  <span className="px-2 py-0.5 rounded-md text-[10px] font-black tracking-wider uppercase bg-white/90 text-sky-800 backdrop-blur-md border border-slate-200 shadow-xs">
-                    {item.category}
+                  <span className="glass-shape inline-block px-2.5 py-0.5 rounded-md text-[10px] font-black tracking-wider uppercase">
+                    <span className="relative z-10">{item.category}</span>
                   </span>
                 </div>
               </div>
@@ -176,8 +176,8 @@ export const GraphicSection: React.FC<GraphicSectionProps> = ({ theme, graphics 
             <div className="p-4 sm:p-6 bg-slate-900 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-slate-100">
               <div>
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="text-xs font-semibold px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30">
-                    {currentGraphic.category}
+                  <span className="glass-sky text-xs font-semibold px-2.5 py-0.5 rounded-md">
+                    <span className="relative z-10">{currentGraphic.category}</span>
                   </span>
                   <span className="text-xs text-slate-400">
                     {selectedGraphicIndex + 1} of {graphics.length}

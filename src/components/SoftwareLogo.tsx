@@ -166,6 +166,43 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ type, className = ''
         </div>
       );
 
+    case 'figma':
+      // Figma official multi-color icon on sleek dark surface
+      return (
+        <div
+          style={{ width: size, height: size }}
+          className={`rounded-xl flex items-center justify-center font-black select-none shadow-md border border-slate-700/70 flex-shrink-0 bg-[#1E1E1E] p-2 transition-transform ${className}`}
+        >
+          <svg
+            viewBox="0 0 38 57"
+            className="w-full h-full"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z"
+              fill="#1ABCFE"
+            />
+            <path
+              d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z"
+              fill="#0ACF83"
+            />
+            <path
+              d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z"
+              fill="#FF7262"
+            />
+            <path
+              d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z"
+              fill="#F24E1E"
+            />
+            <path
+              d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z"
+              fill="#A259FF"
+            />
+          </svg>
+        </div>
+      );
+
     case 'word':
       // Microsoft Word Official Blue with Document Icon & W
       return (
@@ -280,7 +317,147 @@ export const SoftwareLogo: React.FC<SoftwareLogoProps> = ({ type, className = ''
         </div>
       );
 
+    case 'chatgpt':
+      // OpenAI / ChatGPT signature emerald-teal knot icon
+      return (
+        <div
+          style={{ width: size, height: size }}
+          className={`rounded-xl flex items-center justify-center font-black select-none shadow-md border border-emerald-400/40 flex-shrink-0 bg-[#10A37F] p-2 transition-transform ${className}`}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            className="w-full h-full"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"
+              fill="#FFFFFF"
+            />
+          </svg>
+        </div>
+      );
+
+    case 'gemini':
+      // Google Gemini 4-point gradient star icon
+      return (
+        <div
+          style={{ width: size, height: size }}
+          className={`rounded-xl flex items-center justify-center font-black select-none shadow-md border border-blue-400/40 flex-shrink-0 bg-slate-950 p-2 transition-transform ${className}`}
+        >
+          <svg viewBox="0 0 24 24" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gemini-star-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#4285F4" />
+                <stop offset="50%" stopColor="#9B72CB" />
+                <stop offset="100%" stopColor="#D96570" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M12 1C12 7.075 16.925 12 23 12C16.925 12 12 16.925 12 23C12 16.925 7.075 12 1 12C7.075 12 12 7.075 12 1Z"
+              fill="url(#gemini-star-grad)"
+            />
+          </svg>
+        </div>
+      );
+
+    case 'claude':
+      // Anthropic Claude signature warm terracotta sunburst icon
+      return (
+        <div
+          style={{ width: size, height: size }}
+          className={`rounded-xl flex items-center justify-center font-black select-none shadow-md border border-orange-300/50 flex-shrink-0 bg-[#D97757] p-2 transition-transform ${className}`}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            className="w-full h-full"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M12 2L13.3 8.2L18.4 4.1L15.1 9.8L21.5 9.2L15.8 12.1L21 15.8L14.7 14.3L16.3 20.6L12 15.7L7.7 20.6L9.3 14.3L3 15.8L8.2 12.1L2.5 9.2L8.9 9.8L5.6 4.1L10.7 8.2L12 2Z"
+              fill="#FFFFFF"
+            />
+          </svg>
+        </div>
+      );
+
+    case 'aistudio':
+      // Google AI Studio dual-star glowing blue-cyan badge
+      return (
+        <div
+          style={{ width: size, height: size }}
+          className={`rounded-xl flex items-center justify-center font-black select-none shadow-md border border-sky-400/50 flex-shrink-0 bg-gradient-to-br from-blue-600 via-indigo-600 to-cyan-500 p-2 transition-transform ${className}`}
+        >
+          <svg viewBox="0 0 24 24" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M10.5 3C10.5 7.4 14.1 11 18.5 11C14.1 11 10.5 14.6 10.5 19C10.5 14.6 6.9 11 2.5 11C6.9 11 10.5 7.4 10.5 3Z"
+              fill="#FFFFFF"
+            />
+            <path
+              d="M18.5 13C18.5 15.2 20.3 17 22.5 17C20.3 17 18.5 18.8 18.5 21C18.5 18.8 16.7 17 14.5 17C16.7 17 18.5 15.2 18.5 13Z"
+              fill="#BAE6FD"
+            />
+          </svg>
+        </div>
+      );
+
+    case 'elevenlabs':
+      // ElevenLabs iconic minimalist vertical twin-bars mark
+      return (
+        <div
+          style={{ width: size, height: size }}
+          className={`rounded-xl flex items-center justify-center font-black select-none shadow-md border border-slate-700/70 flex-shrink-0 bg-[#0A0A0A] p-2.5 transition-transform ${className}`}
+        >
+          <svg viewBox="0 0 24 24" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6.5" y="3" width="4" height="18" rx="1" fill="#FFFFFF" />
+            <rect x="13.5" y="3" width="4" height="18" rx="1" fill="#FFFFFF" />
+          </svg>
+        </div>
+      );
+
+    case 'museai':
+      return <MuseAiLogo size={size} className={className} />;
+
     default:
       return null;
   }
+};
+
+const MuseAiLogo: React.FC<{ size: number; className?: string }> = ({ size, className = '' }) => {
+  const [imgFailed, setImgFailed] = React.useState(false);
+
+  return (
+    <div
+      style={{ width: size, height: size }}
+      className={`rounded-xl flex items-center justify-center select-none shadow-md border border-blue-400/40 flex-shrink-0 overflow-hidden bg-gradient-to-br from-[#0040DC] via-[#0064E0] to-[#0082FB] transition-transform ${className}`}
+    >
+      {!imgFailed ? (
+        <img
+          src="https://www.google.com/s2/favicons?domain=muse.ai&sz=128"
+          alt="Muse AI original logo"
+          referrerPolicy="no-referrer"
+          className="w-full h-full object-contain bg-white p-1"
+          onError={() => setImgFailed(true)}
+        />
+      ) : (
+        <svg viewBox="0 0 64 64" className="w-full h-full p-2.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11 48C10 38 14 15 20.5 14C25.5 13.2 26.5 34.5 31 35C35.5 35.5 38.5 13.8 43.8 14.5C49 15.2 49.5 39 54 44"
+            stroke="#FFFFFF"
+            strokeWidth="6.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M20.5 14C25.5 13.2 26.5 34.5 31 35C35.5 35.5 38.5 13.8 43.8 14.5"
+            stroke="#BAE6FD"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            opacity="0.7"
+          />
+        </svg>
+      )}
+    </div>
+  );
 };

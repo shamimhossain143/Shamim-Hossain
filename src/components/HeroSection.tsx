@@ -47,13 +47,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ theme, featuredVideo }
 
             {/* Profile Info, Greeting & Creative Title - Vertically Centered */}
             <div className="flex-1 text-center md:text-left py-6 sm:py-8 my-auto flex flex-col justify-center">
-              <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase mb-3 border shadow-2xs self-center md:self-start ${
-                isDark
-                  ? 'border-sky-500/30 bg-sky-950/50 text-sky-400'
-                  : 'border-sky-400/50 bg-sky-50 text-sky-800'
-              }`}>
-                <Sparkles className="w-3.5 h-3.5 text-sky-500" />
-                <span>Available for Projects &amp; Collaborations</span>
+              <div className="glass-sky inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase mb-3 self-center md:self-start">
+                <Sparkles className="w-3.5 h-3.5 text-sky-500 relative z-10" />
+                <span className="relative z-10">Available for Projects &amp; Collaborations</span>
               </div>
 
               <h1 className={`text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-3 uppercase ${
@@ -67,21 +63,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ theme, featuredVideo }
                 {/* Soft ambient colored glow behind badge */}
                 <div className="absolute -inset-1 rounded-2xl bg-gradient-to-r from-sky-500/40 via-cyan-400/30 to-blue-600/40 blur-md opacity-75 group-hover:opacity-100 transition duration-500 group-hover:blur-lg" />
                 
-                {/* Inner badge container with crisp borders, glassy highlights, and glow shadow */}
-                <div className="relative inline-flex items-center gap-2.5 px-4.5 py-2.5 rounded-2xl bg-gradient-to-r from-slate-950 via-slate-900 to-sky-950 text-white shadow-[0_0_20px_rgba(56,189,248,0.25)] border border-sky-400/40 ring-1 ring-sky-300/20 backdrop-blur-sm">
+                {/* Inner badge container with smoked liquid crystal glass */}
+                <div className="glass-dark relative inline-flex items-center gap-2.5 px-4.5 py-2.5 rounded-2xl">
                   {/* Glowing Pulse Dot */}
-                  <span className="relative flex h-2.5 w-2.5">
+                  <span className="relative flex h-2.5 w-2.5 z-10">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75" />
                     <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-sky-400 shadow-[0_0_8px_#38bdf8]" />
                   </span>
 
                   {/* Gradient Headline Text */}
-                  <span className="text-sm sm:text-base font-extrabold tracking-wider uppercase bg-clip-text text-transparent bg-gradient-to-r from-white via-sky-100 to-sky-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
+                  <span className="relative z-10 text-sm sm:text-base font-extrabold tracking-wider uppercase bg-clip-text text-transparent bg-gradient-to-r from-white via-sky-100 to-sky-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]">
                     Video Editor &amp; Graphic Designer
                   </span>
 
-                  {/* PRO Pill with Neon Glow Accent */}
-                  <span className="inline-block text-[11px] font-black px-2.5 py-0.5 rounded-lg bg-gradient-to-r from-sky-500/25 to-blue-500/25 text-sky-300 border border-sky-400/40 uppercase tracking-widest shadow-[0_0_12px_rgba(56,189,248,0.35)]">
+                  {/* PRO Pill with Liquid Sky Glass */}
+                  <span className="relative z-10 inline-block text-[11px] font-black px-2.5 py-0.5 rounded-lg bg-sky-400/20 backdrop-blur-md text-sky-200 border border-sky-300/45 uppercase tracking-widest shadow-[inset_0_1px_1px_rgba(255,255,255,0.35),0_0_12px_rgba(56,189,248,0.3)]">
                     PRO
                   </span>
                 </div>
@@ -92,13 +88,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ theme, featuredVideo }
                 {['Dynamic Editing', 'Motion Graphics', 'Color Grading', 'Sound Design', 'Visual Storytelling'].map((skill, idx) => (
                   <span
                     key={idx}
-                    className={`text-xs px-3 py-1.5 rounded-lg font-bold border transition-colors ${
-                      isDark
-                        ? 'bg-slate-800/80 border-slate-700 text-slate-200 hover:border-sky-500/50 hover:text-sky-400'
-                        : 'bg-slate-100 border-slate-200 text-slate-800 hover:border-sky-500/40 hover:text-sky-700'
-                    }`}
+                    className="glass-shape text-xs px-3 py-1.5 rounded-lg font-bold"
                   >
-                    {skill}
+                    <span className="relative z-10">{skill}</span>
                   </span>
                 ))}
               </div>
@@ -108,27 +100,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ theme, featuredVideo }
                 <a
                   id="hero-contact-cta"
                   href="#contact"
-                  className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm transition-all shadow-sm hover:scale-[1.02] ${
-                    isDark
-                      ? 'bg-sky-600 hover:bg-sky-500 text-white shadow-[0_0_15px_rgba(14,165,233,0.3)]'
-                      : 'bg-slate-900 hover:bg-slate-800 text-white'
+                  className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm hover:scale-[1.02] ${
+                    isDark ? 'glass-active' : 'glass-dark'
                   }`}
                 >
-                  <Mail className="w-4 h-4" />
-                  <span>Get in Touch</span>
+                  <Mail className="w-4 h-4 relative z-10" />
+                  <span className="relative z-10">Get in Touch</span>
                 </a>
 
                 <a
                   id="hero-browse-work-btn"
                   href="#videos"
-                  className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold transition-all group border ${
-                    isDark
-                      ? 'border-slate-700 bg-slate-800/90 text-slate-200 hover:bg-slate-700 hover:text-sky-400'
-                      : 'border-slate-200 bg-white hover:bg-slate-50 text-slate-800 hover:text-sky-700'
-                  }`}
+                  className="glass-shape inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-bold group"
                 >
-                  <span>Browse Videos</span>
-                  <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
+                  <span className="relative z-10">Browse Videos</span>
+                  <span className="relative z-10 transition-transform duration-200 group-hover:translate-x-1">→</span>
                 </a>
               </div>
             </div>
@@ -148,13 +134,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ theme, featuredVideo }
           >
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
               <div>
-                <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase mb-2 border shadow-2xs ${
-                  isDark
-                    ? 'border-sky-500/30 bg-sky-950/50 text-sky-400'
-                    : 'border-sky-400/50 bg-sky-50 text-sky-800'
-                }`}>
-                  <Play className="w-3.5 h-3.5 text-sky-500 fill-sky-500" />
-                  <span>{featuredVideo.category}</span>
+                <div className="glass-sky inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase mb-2">
+                  <Play className="w-3.5 h-3.5 text-sky-500 fill-sky-500 relative z-10" />
+                  <span className="relative z-10">{featuredVideo.category}</span>
                 </div>
                 <h2 className={`text-2xl sm:text-3xl font-black tracking-tight ${
                   isDark ? 'text-white' : 'text-slate-950'
@@ -172,13 +154,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ theme, featuredVideo }
                 {featuredVideo.tags.map((tag, tIdx) => (
                   <span
                     key={tIdx}
-                    className={`text-xs px-2.5 py-1 rounded-lg font-mono font-bold border ${
-                      isDark
-                        ? 'bg-slate-800 text-slate-300 border-slate-700'
-                        : 'bg-slate-100 text-slate-800 border-slate-200'
-                    }`}
+                    className="glass-shape text-xs px-2.5 py-1 rounded-lg font-mono font-bold"
                   >
-                    #{tag}
+                    <span className="relative z-10">#{tag}</span>
                   </span>
                 ))}
               </div>

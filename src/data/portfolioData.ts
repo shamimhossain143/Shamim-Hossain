@@ -165,6 +165,70 @@ export const GRAPHIC_PROJECTS: GraphicProject[] = [
     category: 'Key Art & Poster',
     postImgUrl: 'https://postimg.cc/qg9hpG3v',
     directImageUrl: 'https://i.postimg.cc/BQvxcYZH/Shamim-Hossaon.png'
+  },
+  {
+    id: 'graphic-13',
+    filename: 'https://i.postimg.cc/vTrkjJV4/Frame-427321373121.png',
+    title: 'Creative Poster & Visual Showcase 13',
+    category: 'Graphic Design',
+    postImgUrl: 'https://postimg.cc/kR5TRhwC',
+    directImageUrl: 'https://i.postimg.cc/vTrkjJV4/Frame-427321373121.png'
+  },
+  {
+    id: 'graphic-14',
+    filename: 'https://i.postimg.cc/3xS6PCdJ/Frame-427321348212.png',
+    title: 'Modern Layout & Design Artwork 14',
+    category: 'Key Art & Poster',
+    postImgUrl: 'https://postimg.cc/xXmtmmvW',
+    directImageUrl: 'https://i.postimg.cc/3xS6PCdJ/Frame-427321348212.png'
+  },
+  {
+    id: 'graphic-15',
+    filename: 'https://i.postimg.cc/Y9mJNG2g/Frame-427321364.png',
+    title: 'Social Media Visual Composition 15',
+    category: 'Social Branding',
+    postImgUrl: 'https://postimg.cc/njpRpLDc',
+    directImageUrl: 'https://i.postimg.cc/Y9mJNG2g/Frame-427321364.png'
+  },
+  {
+    id: 'graphic-16',
+    filename: 'https://i.postimg.cc/50FZ5Y9L/Frame-427321367.png',
+    title: 'Brand Identity & Poster Design 16',
+    category: 'Editorial Poster',
+    postImgUrl: 'https://postimg.cc/bDpCpvtw',
+    directImageUrl: 'https://i.postimg.cc/50FZ5Y9L/Frame-427321367.png'
+  },
+  {
+    id: 'graphic-17',
+    filename: 'https://i.postimg.cc/x1x7WycN/Frame-4273213692121.jpg',
+    title: 'Dynamic Visual Concept & Art 17',
+    category: 'Visual Showcase',
+    postImgUrl: 'https://postimg.cc/ZWNVNNPJ',
+    directImageUrl: 'https://i.postimg.cc/x1x7WycN/Frame-4273213692121.jpg'
+  },
+  {
+    id: 'graphic-18',
+    filename: 'https://i.postimg.cc/bNR4RjPT/Frame-123.png',
+    title: 'Featured Creative Artwork 18',
+    category: 'Creative Design',
+    postImgUrl: 'https://postimg.cc/KRR9ZwRk',
+    directImageUrl: 'https://i.postimg.cc/bNR4RjPT/Frame-123.png'
+  },
+  {
+    id: 'graphic-19',
+    filename: 'https://i.postimg.cc/yYzzPPZx/Frame-4273213783232.jpg',
+    title: 'Editorial Visual & Poster Art 19',
+    category: 'Poster & Cover',
+    postImgUrl: 'https://postimg.cc/RqG8CwGx',
+    directImageUrl: 'https://i.postimg.cc/yYzzPPZx/Frame-4273213783232.jpg'
+  },
+  {
+    id: 'graphic-20',
+    filename: 'https://i.postimg.cc/NjfSJPGp/Frame-61213.png',
+    title: 'Signature Graphic Design Work 20',
+    category: 'Key Art & Poster',
+    postImgUrl: 'https://postimg.cc/RNygqdHH',
+    directImageUrl: 'https://i.postimg.cc/NjfSJPGp/Frame-61213.png'
   }
 ];
 

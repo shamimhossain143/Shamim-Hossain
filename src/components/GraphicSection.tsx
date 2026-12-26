@@ -61,11 +61,14 @@ export const GraphicSection: React.FC<GraphicSectionProps> = ({ theme, graphics 
               {/* Image Container with hover zoom */}
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100 flex items-center justify-center">
                 <img
-                  id={`img-${item.filename.replace('.', '-')}`}
+                  id={`img-${item.id}`}
                   src={item.filename}
                   alt={`Graphic Design ${index + 1} - ${item.title}`}
+                  referrerPolicy="no-referrer"
                   onError={(e) => {
-                    e.currentTarget.src = item.directImageUrl;
+                    if (e.currentTarget.src !== item.directImageUrl) {
+                      e.currentTarget.src = item.directImageUrl;
+                    }
                   }}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   loading="lazy"
@@ -165,8 +168,11 @@ export const GraphicSection: React.FC<GraphicSectionProps> = ({ theme, graphics 
                 id="lightbox-full-img"
                 src={currentGraphic.filename}
                 alt={currentGraphic.title}
+                referrerPolicy="no-referrer"
                 onError={(e) => {
-                  e.currentTarget.src = currentGraphic.directImageUrl;
+                  if (e.currentTarget.src !== currentGraphic.directImageUrl) {
+                    e.currentTarget.src = currentGraphic.directImageUrl;
+                  }
                 }}
                 className="max-h-[68vh] w-auto max-w-full object-contain rounded-lg shadow-xl"
               />

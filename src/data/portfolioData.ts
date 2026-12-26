@@ -8,7 +8,7 @@ export const USER_INFO = {
   whatsapp: '+8801620572429',
   whatsappDisplay: '01620572429',
   facebookUrl: 'https://www.facebook.com/ksg.shamim',
-  address: 'Holding No.99, Satarkul, Uttar Badda, Dhaka-12',
+  address: 'Holding No.99, Satarkul, Uttar Badda, Dhaka-1212',
   locationCity: 'Dhaka, Bangladesh',
   profileImage: 'profile.png',
   fallbackProfileImage: 'https://i.postimg.cc/xT1qjt3L/Shamim-Hossain-3706-(1).png',

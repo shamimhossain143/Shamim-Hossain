@@ -193,7 +193,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ theme }) => {
                       </span>
                     </div>
                     <p className="text-sm sm:text-base font-black text-slate-950 mt-1 leading-snug">
-                      Holding No.99, Satarkul, Uttar Badda, Dhaka-12
+                      Holding No.99, Satarkul, Uttar Badda, Dhaka-1212
                     </p>
                     <span className="text-xs text-slate-600 mt-0.5 block font-semibold">
                       Available for in-person studio meetings &amp; remote collaborations
@@ -331,7 +331,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ theme }) => {
             <span>•</span>
             <span className="flex items-center gap-1 text-slate-800 font-bold">
               <MapPin className="w-3 h-3 text-amber-600 shrink-0" />
-              Holding No.99, Satarkul, Uttar Badda, Dhaka-12
+              Holding No.99, Satarkul, Uttar Badda, Dhaka-1212
             </span>
             <span>•</span>
             <a

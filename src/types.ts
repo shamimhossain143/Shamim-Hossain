@@ -17,6 +17,7 @@ export interface GraphicProject {
   postImgUrl: string;
   directImageUrl: string;
   aspectRatio?: string;
+  projectUrl?: string;
 }
 
 export interface EducationItem {

@@ -229,6 +229,15 @@ export const GRAPHIC_PROJECTS: GraphicProject[] = [
     category: 'Key Art & Poster',
     postImgUrl: 'https://postimg.cc/RNygqdHH',
     directImageUrl: 'https://i.postimg.cc/NjfSJPGp/Frame-61213.png'
+  },
+  {
+    id: 'graphic-21',
+    filename: 'https://i.postimg.cc/BZKZSt0M/Untitled-(1).png',
+    title: 'Export Sheba 100 Bangla and English News',
+    category: 'News & Editorial',
+    postImgUrl: 'https://postimg.cc/4nXRwfn9',
+    directImageUrl: 'https://i.postimg.cc/BZKZSt0M/Untitled-(1).png',
+    projectUrl: 'https://shorturl.at/bYS3U'
   }
 ];
 

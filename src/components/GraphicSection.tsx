@@ -51,56 +51,87 @@ export const GraphicSection: React.FC<GraphicSectionProps> = ({ theme, graphics 
 
         {/* Image Cards Grid (4 columns per row on desktop/large screens, 2 on mobile/tablet) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-          {graphics.map((item, index) => (
-            <div
-              key={item.id}
-              id={`graphic-card-${index + 1}`}
-              onClick={() => setSelectedGraphicIndex(index)}
-              className="shape-glow group cursor-pointer rounded-2xl border border-slate-200/90 bg-white shadow-xs hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col hover:-translate-y-1"
-            >
-              {/* Image Container with hover zoom */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100 flex items-center justify-center">
-                <img
-                  id={`img-${item.id}`}
-                  src={item.filename}
-                  alt={`Graphic Design ${index + 1} - ${item.title}`}
-                  referrerPolicy="no-referrer"
-                  onError={(e) => {
-                    if (e.currentTarget.src !== item.directImageUrl) {
-                      e.currentTarget.src = item.directImageUrl;
-                    }
-                  }}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
+          {graphics.map((item, index) => {
+            const cardInner = (
+              <>
+                {/* Image Container with hover zoom */}
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100 flex items-center justify-center">
+                  <img
+                    id={`img-${item.id}`}
+                    src={item.filename}
+                    alt={`Graphic Design ${index + 1} - ${item.title}`}
+                    referrerPolicy="no-referrer"
+                    onError={(e) => {
+                      if (e.currentTarget.src !== item.directImageUrl) {
+                        e.currentTarget.src = item.directImageUrl;
+                      }
+                    }}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
 
-                {/* Hover overlay with zoom icon */}
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-3">
-                  <span className="p-2.5 rounded-full bg-sky-500 text-white shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
-                    <Maximize2 className="w-4 h-4" />
-                  </span>
+                  {/* Hover overlay with icon */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-3">
+                    <span className="p-2.5 rounded-full bg-sky-500 text-white shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                      {item.projectUrl ? (
+                        <ExternalLink className="w-4 h-4" />
+                      ) : (
+                        <Maximize2 className="w-4 h-4" />
+                      )}
+                    </span>
+                  </div>
+
+                  <div className="absolute top-2.5 left-2.5">
+                    <span className="glass-shape inline-block px-2.5 py-0.5 rounded-md text-[10px] font-black tracking-wider uppercase">
+                      <span className="relative z-10">{item.category}</span>
+                    </span>
+                  </div>
                 </div>
 
-                <div className="absolute top-2.5 left-2.5">
-                  <span className="glass-shape inline-block px-2.5 py-0.5 rounded-md text-[10px] font-black tracking-wider uppercase">
-                    <span className="relative z-10">{item.category}</span>
-                  </span>
+                {/* Card Caption without raw filename */}
+                <div className="p-3 sm:p-3.5 flex items-center justify-between">
+                  <div className="min-w-0 pr-2">
+                    <h3 className="font-black text-xs sm:text-sm text-slate-950 group-hover:text-sky-700 transition-colors leading-snug">
+                      {item.title}
+                    </h3>
+                  </div>
+                  <div className="p-1.5 rounded-lg text-slate-500 group-hover:text-slate-950 group-hover:bg-slate-100 transition-colors shrink-0">
+                    {item.projectUrl ? (
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    ) : (
+                      <Maximize2 className="w-3.5 h-3.5" />
+                    )}
+                  </div>
                 </div>
+              </>
+            );
+
+            const cardClass =
+              'shape-glow group cursor-pointer rounded-2xl border border-slate-200/90 bg-white shadow-xs hover:shadow-md transition-all duration-300 overflow-hidden flex flex-col hover:-translate-y-1';
+
+            return item.projectUrl ? (
+              <a
+                key={item.id}
+                id={`graphic-card-${index + 1}`}
+                href={item.projectUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`Open ${item.title}`}
+                className={cardClass}
+              >
+                {cardInner}
+              </a>
+            ) : (
+              <div
+                key={item.id}
+                id={`graphic-card-${index + 1}`}
+                onClick={() => setSelectedGraphicIndex(index)}
+                className={cardClass}
+              >
+                {cardInner}
               </div>
-
-              {/* Card Caption without raw filename */}
-              <div className="p-3 sm:p-3.5 flex items-center justify-between">
-                <div className="min-w-0 pr-2">
-                  <h3 className="font-black text-xs sm:text-sm text-slate-950 group-hover:text-sky-700 transition-colors truncate">
-                    {item.title}
-                  </h3>
-                </div>
-                <div className="p-1.5 rounded-lg text-slate-500 group-hover:text-slate-950 group-hover:bg-slate-100 transition-colors shrink-0">
-                  <Maximize2 className="w-3.5 h-3.5" />
-                </div>
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
       </div>
